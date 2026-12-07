@@ -1,5 +1,7 @@
 # PNP Lean verification
 
+**README updated:** 7 December 2026 (America/Anchorage). Documentation date only; historical proof and verification dates remain unchanged.
+
 [Current submission](../../README.md) · [Formalization scope](PNP.md) · [Verification receipt](../../submission/VERIFICATION.md)
 
 This is the current public PNP proof project. The older private export lacks `TryxMathic.lean`; use this complete directory and its pinned dependencies for the current build.
@@ -25,7 +27,7 @@ lake env lean TryxProof.lean
 lake env lean TryxMathic.lean
 ```
 
-Lean: `leanprover/lean4:v4.34.0-rc2`. Mathlib revision: `85e3a25e006c35636f0e53b0e9296caca2685bc0`. `lake-manifest.json` pins every package revision. The workflow checks these revisions and confirms the manifest has not changed during dependency fetch.
+Lean: `leanprover/lean4:v4.35.0-rc2`. Mathlib revision: `065356127b1dc0016f66b7283ce0ce2c4055aa55`. `lake-manifest.json` pins every package revision. The workflow checks these revisions and confirms the manifest has not changed during dependency fetch.
 
 [The PNP workflow](../../.github/workflows/verify-pnp-lean.yml) compiles both modules, audits solution files for proof placeholders/project axioms, prints axiom reports and runs Comparator/nanoda in a separate job. `comparator.json` is authoritative for independent-check targets; it currently selects `TryxProof`, not `TryxMathic`.
 
