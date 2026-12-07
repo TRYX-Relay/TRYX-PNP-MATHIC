@@ -1,29 +1,60 @@
-version: "v0.4"
-project:
-  name: "Problem No Problem Mathic"
-  description: "Finite Boolean assignment folding and semantic closure."
-  authors:
-    - "Virgil Lee Gattenby"
-  responsible_maintainers:
-    - "Virgil Lee Gattenby"
-classification:
-  arxiv: ["cs.CC", "math.LO"]
-sources:
-  - title: "Problem No Problem"
-    type: paper
-    relationship: formalizes
-    authors:
-      - "Virgil Lee Gattenby"
-status:
-  scope: >-
-    Three PNP semantic core declarations and three historical accounting
-    declarations selected by comparator.json. Conventional polynomial
-    machine complexity and P=NP are not established by these declarations.
-automation:
-  methods:
-    - method: agent
-      models: ["ChatGPT"]
-      framework: "TRYX MATHIC"
-review:
-  status: "self-assessed"
-  notes: "Historical Lean and Comparator verification recorded; fresh submission verification pending."
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Problem No Problem",
+    "description": "Finite Boolean existential folding: Boolean fold algebra, hinge exactness and recursive semantic correctness, together with three preserved real-accounting declarations. No polynomial-time machine bound or conventional P=NP result is established.",
+    "authors": [
+      "Virgil Lee Gattenby"
+    ],
+    "responsible_maintainers": [
+      "Virgil Lee Gattenby"
+    ],
+    "license": "CC-BY-NC-4.0"
+  },
+  "classification": {
+    "arxiv": [
+      "cs.CC",
+      "math.LO"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Problem No Problem",
+      "authors": [
+        "Virgil Lee Gattenby"
+      ],
+      "type": "paper",
+      "location": "https://github.com/TRYX-Relay/TRYX-PNP-MATHIC/blob/f37db1b07c717dd002469347e47e84972995b024/publications/pnp-mathic/editions/20260918T220300Z/Problem_No_Problem_Paginated.pdf",
+      "relationship": "formalizes",
+      "note": "Partial formalization only. The selected theorem statements and explicit assumptions determine the verified scope; the entire source is not certified."
+    }
+  ],
+  "related_formalizations": [
+    {
+      "id": "https://github.com/TRYX-Relay/TRYX-PNP-MATHIC/blob/f37db1b07c717dd002469347e47e84972995b024/verification/tryx-lean",
+      "relationship": "builds-on",
+      "note": "Preserved proof development at the repair base commit. This repair changes submission metadata and documentation, not theorem bodies."
+    }
+  ],
+  "status": {
+    "scope": "Finite Boolean existential folding: Boolean fold algebra, hinge exactness and recursive semantic correctness, together with three preserved real-accounting declarations. No polynomial-time machine bound or conventional P=NP result is established. Exactly 6 declarations are selected in verification/tryx-lean/comparator.json."
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "models": [
+          "ChatGPT; exact historical model versions not established"
+        ],
+        "framework": "TRYX MATHIC",
+        "tool_setup": "AI-assisted proof development and submission preparation using Lean, Mathlib and Comparator.",
+        "prompting_notes": "Historical prompts, exact division of author and AI proof-writing, and costs are not completely recorded."
+      }
+    ],
+    "notes": "Virgil Lee Gattenby is the author and maintainer. The present agent repair inspected committed theorem statements, configuration, provenance and retained verification records. It does not constitute independent human review."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "notes": "Submission metadata and claim boundaries inspected against committed sources on 2026-12-07; fresh mechanical verification of the repair commit is pending. Historical receipts remain evidence only for their recorded versions."
+  }
+}
